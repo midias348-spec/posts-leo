@@ -421,6 +421,17 @@
    "capa": "posts/carrosseis/leo-carrossel-dezembro-cupom-1.jpg",
    "data": "2026-11-28T19:40-03:00",
    "status": "agendado"
+  },
+  {
+   "id": "reel-desconfia",
+   "tipo": "reel",
+   "arquivo": "ig-desconfia.mp4",
+   "capa": "ig-desconfia-capa.jpg",
+   "titulo": "Desconfia. Inclusive de mim. (voz do Leo)",
+   "cta": "BIO",
+   "data": "2026-11-30T20:40-03:00",
+   "status": "postado",
+   "media_id": "18198620791402832"
   }
  ]
 }
