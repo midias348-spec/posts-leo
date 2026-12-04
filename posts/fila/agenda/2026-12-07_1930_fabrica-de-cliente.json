@@ -3,7 +3,7 @@
  "account": "17841436621167761",
  "action": "create_video_post",
  "titulo": "A Fábrica de Cliente (skill que acha cliente)",
- "quando": "2026-12-07T19:30-03:00",
+ "quando": "2026-12-04T12:00-03:00",
  "params": {
   "video_url": "https://cdn.jsdelivr.net/gh/midias348-spec/posts-leo@0dbb9f6c4a44a26138278e7f2dc3ec07698faeb8/posts/ig-fabrica-de-cliente.mp4",
   "cover_url": "https://cdn.jsdelivr.net/gh/midias348-spec/posts-leo@0dbb9f6c4a44a26138278e7f2dc3ec07698faeb8/posts/ig-fabrica-de-cliente-capa.jpg",

@@ -3,7 +3,7 @@
  "account": "17841436621167761",
  "action": "create_video_post",
  "titulo": "O dia em que a máquina errou (Petrov 1983)",
- "quando": "2026-12-06T21:30-03:00",
+ "quando": "2026-12-05T12:30-03:00",
  "params": {
   "video_url": "https://cdn.jsdelivr.net/gh/midias348-spec/posts-leo@cb69535fc477f34c9ceb78d4d08faf3d661f1557/posts/ig-maquina-errou.mp4",
   "cover_url": "https://cdn.jsdelivr.net/gh/midias348-spec/posts-leo@cb69535fc477f34c9ceb78d4d08faf3d661f1557/posts/ig-maquina-errou-capa.jpg",
