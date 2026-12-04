@@ -1,0 +1,13 @@
+{
+ "connector": "instagram",
+ "account": "17841436621167761",
+ "action": "create_video_post",
+ "titulo": "O dia em que a máquina errou (Petrov 1983)",
+ "quando": "2026-12-06T21:30-03:00",
+ "params": {
+  "video_url": "https://cdn.jsdelivr.net/gh/midias348-spec/posts-leo@53ad78e17029c3d6a88acacdd7fd412891757286/posts/ig-maquina-errou.mp4",
+  "cover_url": "https://cdn.jsdelivr.net/gh/midias348-spec/posts-leo@53ad78e17029c3d6a88acacdd7fd412891757286/posts/ig-maquina-errou-capa.jpg",
+  "share_to_feed": true,
+  "caption": "26 de setembro de 1983. Um satélite soviético avisou: 5 mísseis americanos a caminho.\nO homem de plantão tinha minutos pra decidir. E decidiu não dar o alarme.\nA máquina tinha certeza. E estava errada.\n\nE você: confia 100% na IA ou ainda acha que precisa de alguém dirigindo? Responde aqui 👇\n\nQuer fazer vídeos nesse nível? Comenta AGÊNCIA que eu te mando o link no direct (me segue pra mensagem chegar).\n\n#historia #inteligenciaartificial #guerrafria #ia #claude"
+ }
+}
