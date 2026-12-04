@@ -1,0 +1,13 @@
+{
+ "connector": "instagram",
+ "account": "17841436621167761",
+ "action": "create_video_post",
+ "titulo": "A Fábrica de Cliente (skill que acha cliente)",
+ "quando": "2026-12-07T19:30-03:00",
+ "params": {
+  "video_url": "https://cdn.jsdelivr.net/gh/midias348-spec/posts-leo@0dbb9f6c4a44a26138278e7f2dc3ec07698faeb8/posts/ig-fabrica-de-cliente.mp4",
+  "cover_url": "https://cdn.jsdelivr.net/gh/midias348-spec/posts-leo@0dbb9f6c4a44a26138278e7f2dc3ec07698faeb8/posts/ig-fabrica-de-cliente-capa.jpg",
+  "share_to_feed": true,
+  "caption": "Mano, para de caçar cliente. 🏭\n\nSaiu uma skill nova no Claude que encontra quem tá precisando do seu serviço: gente reclamando na internet exatamente do problema que você resolve.\n\n1 · Você mostra seu nicho\n2 · Ele caça quem precisa e dá nota pra cada um\n3 · Ele escreve a primeira mensagem, específica pra cada pessoa\n4 · Você só aperta enviar\n\nComenta FÁBRICA que eu te mando o passo a passo no direct (me segue pra mensagem chegar).\n\nCliente pediu vídeo e você não sabe editar? O Agência de Bolso tá no link da bio.\n\n#claude #inteligenciaartificial #prospeccao #clientes #ia"
+ }
+}
