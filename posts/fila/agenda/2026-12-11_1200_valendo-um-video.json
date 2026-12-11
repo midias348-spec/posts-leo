@@ -1,0 +1,13 @@
+{
+ "connector": "instagram",
+ "account": "17841436621167761",
+ "action": "create_video_post",
+ "titulo": "Valendo um Vídeo (programa de auditório)",
+ "quando": "2026-12-11T12:00-03:00",
+ "params": {
+  "video_url": "https://cdn.jsdelivr.net/gh/midias348-spec/posts-leo@6bd0125/posts/Valendo-um-Video-Agencia-de-Bolso.mp4",
+  "cover_url": "https://cdn.jsdelivr.net/gh/midias348-spec/posts-leo@6bd0125/posts/Valendo-um-Video-capa.jpg",
+  "share_to_feed": true,
+  "caption": "Valendo o vídeo da tua loja pronto até amanhã. 🎤⏱️\n\nA) contratar filmagem ❌\nB) pedir pro sobrinho ❌\nC) gravar no celular ❌\nD) ???\n\nA D é a Agência de Bolso: 35 modelos de vídeo pro Claude, com edição e música no ritmo. Você manda as fotos do teu negócio e ele monta o filme. Por R$ 37.\n\nComenta KIT que chega no teu direct. 📩\n\n(história ilustrativa)"
+ }
+}
