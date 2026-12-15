@@ -1,0 +1,14 @@
+{
+ "connector": "instagram",
+ "account": "17841436621167761",
+ "action": "create_video_post",
+ "titulo": "Autópsia do vídeo com cara de IA",
+ "quando": "2026-12-15T19:40-03:00",
+ "status": "publicado",
+ "media_id": "18142301389636607",
+ "params": {
+  "video_url": "https://cdn.jsdelivr.net/gh/midias348-spec/posts-leo@4e5184a/posts/autopsia-cara-de-ia.mp4",
+  "cover_url": "https://cdn.jsdelivr.net/gh/midias348-spec/posts-leo@4e5184a/posts/autopsia-cara-de-ia-capa.jpg",
+  "share_to_feed": true
+ }
+}
