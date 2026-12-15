@@ -1,0 +1,14 @@
+{
+ "connector": "instagram",
+ "account": "17841436621167761",
+ "action": "create_video_post",
+ "titulo": "A Fila (desenho anos 30, narrador x personagem)",
+ "quando": "2026-12-15T20:45-03:00",
+ "status": "publicado",
+ "media_id": "18400236661160992",
+ "params": {
+  "video_url": "https://cdn.jsdelivr.net/gh/midias348-spec/posts-leo@6281a4e/posts/a-fila-desenho.mp4",
+  "cover_url": "https://cdn.jsdelivr.net/gh/midias348-spec/posts-leo@6281a4e/posts/a-fila-desenho-capa.jpg",
+  "share_to_feed": true
+ }
+}
