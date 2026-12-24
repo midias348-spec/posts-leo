@@ -1,0 +1,14 @@
+{
+ "connector": "instagram",
+ "account": "17841436621167761",
+ "action": "create_video_post",
+ "titulo": "Peguei minha IA no celular (escritório de agentes + chicote)",
+ "quando": "2026-12-23T22:00-03:00",
+ "status": "publicado",
+ "media_id": "18007431536809514",
+ "params": {
+  "video_url": "https://raw.githubusercontent.com/midias348-spec/posts-leo/7c1f664103615d264cb905cb596ee4a1bf180937/posts/ia-no-celular.mp4",
+  "cover_url": "https://raw.githubusercontent.com/midias348-spec/posts-leo/7c1f664103615d264cb905cb596ee4a1bf180937/posts/ia-no-celular-capa.jpg",
+  "share_to_feed": true
+ }
+}
